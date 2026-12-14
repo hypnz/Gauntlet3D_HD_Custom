@@ -1,0 +1,757 @@
+{
+  "materials": [
+    {
+      "name": "soil",
+      "layers": [
+        0,
+        1,
+        2,
+        -1
+      ],
+      "uv": [
+        0.075,
+        0.075,
+        0,
+        2
+      ],
+      "surface": [
+        19,
+        0.16,
+        0,
+        0
+      ],
+      "response": [
+        0.8,
+        0.97,
+        1,
+        0
+      ],
+      "tint": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "category": "Soil"
+    },
+    {
+      "name": "stone",
+      "layers": [
+        3,
+        4,
+        5,
+        -1
+      ],
+      "uv": [
+        0.146,
+        0.146,
+        0,
+        1
+      ],
+      "surface": [
+        19,
+        0.09,
+        0,
+        0
+      ],
+      "response": [
+        0.8,
+        0.97,
+        1,
+        0
+      ],
+      "tint": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "category": "Stone"
+    },
+    {
+      "name": "timber",
+      "layers": [
+        6,
+        7,
+        8,
+        -1
+      ],
+      "uv": [
+        0.075,
+        0.24,
+        0,
+        1
+      ],
+      "surface": [
+        -1,
+        0.09,
+        0,
+        0
+      ],
+      "response": [
+        0.8,
+        0.97,
+        1,
+        0
+      ],
+      "tint": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "category": "Timber"
+    },
+    {
+      "name": "brick",
+      "layers": [
+        9,
+        10,
+        11,
+        -1
+      ],
+      "uv": [
+        0.092,
+        0.092,
+        0,
+        1
+      ],
+      "surface": [
+        -1,
+        0.09,
+        0,
+        0
+      ],
+      "response": [
+        0.8,
+        0.97,
+        1,
+        0
+      ],
+      "tint": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "category": "Brick"
+    },
+    {
+      "name": "hay",
+      "layers": [
+        12,
+        13,
+        14,
+        -1
+      ],
+      "uv": [
+        0.54,
+        0.54,
+        0,
+        0
+      ],
+      "surface": [
+        -1,
+        0.09,
+        0,
+        0
+      ],
+      "response": [
+        0.8,
+        0.97,
+        1,
+        0
+      ],
+      "tint": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "category": "Vegetation"
+    },
+    {
+      "name": "iron",
+      "layers": [
+        15,
+        16,
+        17,
+        -1
+      ],
+      "uv": [
+        0.54,
+        0.54,
+        0,
+        0
+      ],
+      "surface": [
+        -1,
+        0.09,
+        0,
+        0.64
+      ],
+      "response": [
+        0.8,
+        0.28,
+        1,
+        0
+      ],
+      "tint": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "category": "Metal"
+    },
+    {
+      "name": "gravel",
+      "layers": [
+        18,
+        19,
+        20,
+        -1
+      ],
+      "uv": [
+        0.18,
+        0.18,
+        0,
+        1
+      ],
+      "surface": [
+        -1,
+        0.09,
+        0,
+        0
+      ],
+      "response": [
+        0.8,
+        0.97,
+        1,
+        0
+      ],
+      "tint": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "category": "Gravel"
+    },
+    {
+      "name": "wall",
+      "layers": [
+        21,
+        22,
+        23,
+        -1
+      ],
+      "uv": [
+        0.092,
+        0.092,
+        0,
+        1
+      ],
+      "surface": [
+        -1,
+        0.09,
+        0,
+        0
+      ],
+      "response": [
+        0.8,
+        0.97,
+        1,
+        0
+      ],
+      "tint": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "category": "Wall"
+    },
+    {
+      "name": "path",
+      "layers": [
+        24,
+        25,
+        26,
+        -1
+      ],
+      "uv": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "surface": [
+        -1,
+        0.09,
+        0,
+        0
+      ],
+      "response": [
+        0.8,
+        0.97,
+        1,
+        0
+      ],
+      "tint": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "category": "Path"
+    },
+    {
+      "name": "dirt",
+      "layers": [
+        27,
+        28,
+        29,
+        -1
+      ],
+      "uv": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "surface": [
+        -1,
+        0.09,
+        0,
+        0
+      ],
+      "response": [
+        0.8,
+        0.97,
+        1,
+        0
+      ],
+      "tint": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "category": "Dirt"
+    },
+    {
+      "name": "mud",
+      "layers": [
+        30,
+        31,
+        32,
+        -1
+      ],
+      "uv": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "surface": [
+        -1,
+        0.09,
+        0,
+        0
+      ],
+      "response": [
+        0.8,
+        0.97,
+        1,
+        0
+      ],
+      "tint": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "category": "Mud"
+    },
+    {
+      "name": "emitter",
+      "layers": [
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "uv": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "surface": [
+        -1,
+        0.09,
+        0,
+        0
+      ],
+      "response": [
+        0.42,
+        0.97,
+        0.5,
+        0
+      ],
+      "tint": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "category": "Emissive"
+    },
+    {
+      "name": "cloth",
+      "layers": [
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "uv": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "surface": [
+        -1,
+        0.09,
+        0,
+        0
+      ],
+      "response": [
+        0.42,
+        0.97,
+        0.5,
+        0
+      ],
+      "tint": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "category": "Fabric"
+    },
+    {
+      "name": "leather",
+      "layers": [
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "uv": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "surface": [
+        -1,
+        0.09,
+        0,
+        0
+      ],
+      "response": [
+        0.42,
+        0.97,
+        0.5,
+        0
+      ],
+      "tint": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "category": "Leather"
+    },
+    {
+      "name": "cutout",
+      "layers": [
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "uv": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "surface": [
+        -1,
+        0.09,
+        0,
+        0
+      ],
+      "response": [
+        0.42,
+        0.97,
+        0.5,
+        0
+      ],
+      "tint": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "category": "Trim"
+    },
+    {
+      "name": "cutout",
+      "layers": [
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "uv": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "surface": [
+        -1,
+        0.09,
+        0,
+        0
+      ],
+      "response": [
+        0.42,
+        0.97,
+        0.5,
+        0
+      ],
+      "tint": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "category": "Trim"
+    },
+    {
+      "name": "cutout",
+      "layers": [
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "uv": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "surface": [
+        -1,
+        0.09,
+        0,
+        0
+      ],
+      "response": [
+        0.42,
+        0.97,
+        0.5,
+        0
+      ],
+      "tint": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "category": "Trim"
+    },
+    {
+      "name": "cutout",
+      "layers": [
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "uv": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "surface": [
+        -1,
+        0.09,
+        0,
+        0
+      ],
+      "response": [
+        0.42,
+        0.97,
+        0.5,
+        0
+      ],
+      "tint": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "category": "Trim"
+    },
+    {
+      "name": "cutout",
+      "layers": [
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "uv": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "surface": [
+        -1,
+        0.09,
+        0,
+        0
+      ],
+      "response": [
+        0.42,
+        0.97,
+        0.5,
+        0
+      ],
+      "tint": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "category": "Trim"
+    }
+  ],
+  "categories": {
+    "Soil": {
+      "roughnessBias": 0,
+      "variation": 0.085,
+      "snow": 1
+    },
+    "Stone": {
+      "roughnessBias": 0,
+      "variation": 0.085,
+      "snow": 1
+    },
+    "Timber": {
+      "roughnessBias": 0.08,
+      "variation": 0.085,
+      "snow": 1
+    },
+    "Brick": {
+      "roughnessBias": 0,
+      "variation": 0.085,
+      "snow": 1
+    },
+    "Vegetation": {
+      "roughnessBias": 0,
+      "variation": 0.085,
+      "snow": 1
+    },
+    "Metal": {
+      "roughnessBias": 0.08,
+      "variation": 0.085,
+      "snow": 1
+    },
+    "Gravel": {
+      "roughnessBias": 0,
+      "variation": 0.085,
+      "snow": 1
+    },
+    "Wall": {
+      "roughnessBias": 0,
+      "variation": 0.085,
+      "snow": 1
+    },
+    "Path": {
+      "roughnessBias": 0,
+      "variation": 0.085,
+      "snow": 1
+    },
+    "Dirt": {
+      "roughnessBias": 0,
+      "variation": 0.085,
+      "snow": 1
+    },
+    "Mud": {
+      "roughnessBias": 0,
+      "variation": 0.085,
+      "snow": 1
+    },
+    "Emissive": {
+      "roughnessBias": 0,
+      "variation": 0.03,
+      "snow": 1
+    },
+    "Fabric": {
+      "roughnessBias": 0,
+      "variation": 0.03,
+      "snow": 0.25
+    },
+    "Leather": {
+      "roughnessBias": 0,
+      "variation": 0.03,
+      "snow": 0.25
+    },
+    "Trim": {
+      "roughnessBias": 0,
+      "variation": 0.03,
+      "snow": 0.25
+    },
+    "Skin": {
+      "roughnessBias": 0,
+      "variation": 0.03,
+      "snow": 0.25
+    },
+    "Hair": {
+      "roughnessBias": 0,
+      "variation": 0.03,
+      "snow": 0.25
+    },
+    "Glass": {
+      "roughnessBias": 0,
+      "variation": 0.03,
+      "snow": 0.25
+    },
+    "Water": {
+      "roughnessBias": 0,
+      "variation": 0.03,
+      "snow": 0.25
+    },
+    "Fire": {
+      "roughnessBias": 0,
+      "variation": 0.03,
+      "snow": 0.25
+    },
+    "Imported": {
+      "roughnessBias": 0,
+      "variation": 0.03,
+      "snow": 0.25
+    }
+  }
+}

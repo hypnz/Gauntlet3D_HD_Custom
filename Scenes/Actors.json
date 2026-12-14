@@ -1,0 +1,76 @@
+[
+  {
+    "id": "Scout",
+    "asset": "2fce9f75b798984cdd150be1df7466979fe4e9a3f399da04f5b3fce420d1517f",
+    "clip": "READY",
+    "translation": [
+      -5,
+      -2.46,
+      -5
+    ],
+    "rotation": [
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "Runner",
+    "asset": "2fce9f75b798984cdd150be1df7466979fe4e9a3f399da04f5b3fce420d1517f",
+    "clip": "RUN1",
+    "translation": [
+      -4,
+      0,
+      -1
+    ],
+    "parent": "Scout",
+    "phase": 0.12
+  },
+  {
+    "id": "Guardian",
+    "asset": "06516e4b0dc6e8ce7da63b677517b02e5015539da41a2d7f638cf374ec275287",
+    "clip": "WALK",
+    "translation": [
+      8,
+      -2.46,
+      0
+    ],
+    "scale": [
+      0.75,
+      0.75,
+      0.75
+    ]
+  },
+  {
+    "id": "Tentacle",
+    "asset": "cb2197e72616e8361f441171ec70014dc61b21c8e0a5c75abee058693656f5f2",
+    "clip": "ON",
+    "translation": [
+      3,
+      1.42,
+      3
+    ],
+    "scale": [
+      0.6,
+      0.6,
+      0.6
+    ]
+  },
+  {
+    "id": "FadeTest",
+    "asset": "2fce9f75b798984cdd150be1df7466979fe4e9a3f399da04f5b3fce420d1517f",
+    "clip": "READY",
+    "translation": [
+      10,
+      -2.46,
+      -7
+    ],
+    "tint": [
+      0.5,
+      0.9,
+      1
+    ],
+    "alpha": 0.4
+  }
+]

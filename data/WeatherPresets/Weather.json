@@ -1,0 +1,344 @@
+{
+  "01_Clear": {
+    "cloud": 0.12,
+    "fog": 0.001,
+    "wind": 2,
+    "rain": 0,
+    "snow": 0,
+    "temp": 18,
+    "motes": 0,
+    "storm": 0,
+    "hour": 14,
+    "mist": 0.042,
+    "tint": [
+      0.39,
+      0.51,
+      0.68
+    ],
+    "wet": 0,
+    "pack": 0
+  },
+  "02_Overcast": {
+    "cloud": 1,
+    "fog": 0.007,
+    "wind": 4,
+    "rain": 0,
+    "snow": 0,
+    "temp": 10,
+    "motes": 0,
+    "storm": 0,
+    "hour": 14,
+    "mist": 0.042,
+    "tint": [
+      0.39,
+      0.51,
+      0.68
+    ],
+    "wet": 0,
+    "pack": 0
+  },
+  "03_LightRain": {
+    "cloud": 0.74,
+    "fog": 0.005,
+    "wind": 3,
+    "rain": 0.32,
+    "snow": 0,
+    "temp": 14,
+    "motes": 0,
+    "storm": 0,
+    "hour": 14,
+    "mist": 0.042,
+    "tint": [
+      0.39,
+      0.51,
+      0.68
+    ],
+    "wet": 0,
+    "pack": 0
+  },
+  "04_HeavyRain": {
+    "cloud": 0.95,
+    "fog": 0.012,
+    "wind": 8,
+    "rain": 1,
+    "snow": 0,
+    "temp": 11,
+    "motes": 0,
+    "storm": 0,
+    "hour": 14,
+    "mist": 0.042,
+    "tint": [
+      0.39,
+      0.51,
+      0.68
+    ],
+    "wet": 0,
+    "pack": 0
+  },
+  "05_Thunderstorm": {
+    "cloud": 1,
+    "fog": 0.014,
+    "wind": 10,
+    "rain": 0.88,
+    "snow": 0,
+    "temp": 13,
+    "motes": 0,
+    "storm": 7,
+    "hour": 14,
+    "mist": 0.042,
+    "tint": [
+      0.39,
+      0.51,
+      0.68
+    ],
+    "wet": 0,
+    "pack": 0
+  },
+  "06_AfterRain": {
+    "cloud": 0.38,
+    "fog": 0.003,
+    "wind": 1,
+    "rain": 0,
+    "snow": 0,
+    "temp": 18,
+    "motes": 0,
+    "storm": 0,
+    "hour": 14,
+    "mist": 0.042,
+    "tint": [
+      0.39,
+      0.51,
+      0.68
+    ],
+    "wet": 1,
+    "pack": 0
+  },
+  "07_Mist": {
+    "cloud": 0.3,
+    "fog": 0.035,
+    "wind": 1,
+    "rain": 0,
+    "snow": 0,
+    "temp": 9,
+    "motes": 0,
+    "storm": 0,
+    "hour": 7,
+    "mist": 0.24,
+    "tint": [
+      0.39,
+      0.51,
+      0.68
+    ],
+    "wet": 0,
+    "pack": 0
+  },
+  "08_DenseFog": {
+    "cloud": 0.86,
+    "fog": 0.043,
+    "wind": 1,
+    "rain": 0,
+    "snow": 0,
+    "temp": 9,
+    "motes": 0,
+    "storm": 0,
+    "hour": 14,
+    "mist": 0.042,
+    "tint": [
+      0.39,
+      0.51,
+      0.68
+    ],
+    "wet": 0,
+    "pack": 0
+  },
+  "09_Sunset": {
+    "cloud": 0.22,
+    "fog": 0.006,
+    "wind": 2,
+    "rain": 0,
+    "snow": 0,
+    "temp": 18,
+    "motes": 0,
+    "storm": 0,
+    "hour": 17.65,
+    "mist": 0.042,
+    "tint": [
+      0.39,
+      0.51,
+      0.68
+    ],
+    "wet": 0,
+    "pack": 0
+  },
+  "10_Moonlight": {
+    "cloud": 0.08,
+    "fog": 0.005,
+    "wind": 2,
+    "rain": 0,
+    "snow": 0,
+    "temp": 9,
+    "motes": 0,
+    "storm": 0,
+    "hour": 0,
+    "mist": 0.042,
+    "tint": [
+      0.39,
+      0.51,
+      0.68
+    ],
+    "wet": 0,
+    "pack": 0
+  },
+  "11_LightSnow": {
+    "cloud": 0.56,
+    "fog": 0.006,
+    "wind": 3,
+    "rain": 0,
+    "snow": 0.3,
+    "temp": -2,
+    "motes": 0,
+    "storm": 0,
+    "hour": 14,
+    "mist": 0.042,
+    "tint": [
+      0.39,
+      0.51,
+      0.68
+    ],
+    "wet": 0,
+    "pack": 0
+  },
+  "12_Snowpack": {
+    "cloud": 0.45,
+    "fog": 0.004,
+    "wind": 1,
+    "rain": 0,
+    "snow": 0,
+    "temp": -6,
+    "motes": 0,
+    "storm": 0,
+    "hour": 14,
+    "mist": 0.042,
+    "tint": [
+      0.39,
+      0.51,
+      0.68
+    ],
+    "wet": 0,
+    "pack": 0.92
+  },
+  "13_Blizzard": {
+    "cloud": 1,
+    "fog": 0.027,
+    "wind": 16,
+    "rain": 0,
+    "snow": 1,
+    "temp": -9,
+    "motes": 0,
+    "storm": 0,
+    "hour": 14,
+    "mist": 0.042,
+    "tint": [
+      0.39,
+      0.51,
+      0.68
+    ],
+    "wet": 0,
+    "pack": 0
+  },
+  "14_Ash": {
+    "cloud": 0.73,
+    "fog": 0.014,
+    "wind": 3,
+    "rain": 0,
+    "snow": 0,
+    "temp": 23,
+    "motes": 0.66,
+    "storm": 0,
+    "hour": 14,
+    "mist": 0.042,
+    "tint": [
+      0.32,
+      0.22,
+      0.21
+    ],
+    "wet": 0,
+    "pack": 0
+  },
+  "15_PartlyCloudy": {
+    "cloud": 0.53,
+    "fog": 0.002,
+    "wind": 2,
+    "rain": 0,
+    "snow": 0,
+    "temp": 14,
+    "motes": 0,
+    "storm": 0,
+    "hour": 14,
+    "mist": 0.042,
+    "tint": [
+      0.39,
+      0.51,
+      0.68
+    ],
+    "wet": 0,
+    "pack": 0
+  },
+  "16_HeavySnow": {
+    "cloud": 0.83,
+    "fog": 0.014,
+    "wind": 4,
+    "rain": 0,
+    "snow": 0.94,
+    "temp": -5,
+    "motes": 0,
+    "storm": 0,
+    "hour": 14,
+    "mist": 0.042,
+    "tint": [
+      0.39,
+      0.51,
+      0.68
+    ],
+    "wet": 0,
+    "pack": 0
+  },
+  "17_Dust": {
+    "cloud": 0.52,
+    "fog": 0.028,
+    "wind": 13,
+    "rain": 0,
+    "snow": 0,
+    "temp": 36,
+    "motes": 0.88,
+    "storm": 0,
+    "hour": 14,
+    "mist": 0.042,
+    "tint": [
+      0.65,
+      0.33,
+      0.13
+    ],
+    "wet": 0,
+    "pack": 0
+  },
+  "18_Magic": {
+    "cloud": 0.2,
+    "fog": 0.009,
+    "wind": 1,
+    "rain": 0,
+    "snow": 0,
+    "temp": 15,
+    "motes": 0.55,
+    "storm": 0,
+    "hour": 21,
+    "mist": 0.042,
+    "tint": [
+      0.28,
+      0.13,
+      0.8
+    ],
+    "wet": 0,
+    "pack": 0
+  }
+}

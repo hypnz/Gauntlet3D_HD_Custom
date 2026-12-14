@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GauntletHD Engine · Lantern study</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:5vw;max-width:1220px;background:#0d1218;color:#edf2f6;font:16px/1.5 system-ui}header,footer{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header{font:600 13px monospace;letter-spacing:2px;color:#ffca81;border-bottom:1px solid #35404b;padding-bottom:18px}h1{font-size:clamp(28px,5vw,60px);letter-spacing:-.04em;margin:28px 0 0}p,footer{color:#acbac7}figure{position:relative;margin:28px 0 10px;overflow:hidden;border-radius:12px;--split:50%}img{width:100%;display:block}#dry{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--split)) 0 0)}i{position:absolute;top:0;bottom:0;left:var(--split);width:2px;background:#ffe1b3}b{position:absolute;top:12px;background:#12161ce0;padding:5px 12px;font-size:13px;border-radius:6px;left:12px}b+b{right:12px;left:auto}input{width:100%;accent-color:#ffc074;cursor:ew-resize}footer{font-size:13px;margin-top:18px}
+</style>
+<header>GAUNTLETHD ENGINE <span>7.3.1 / D3D12</span></header>
+<h1>One lantern, two conditions</h1><p>Move the slider to compare the flame, glass and surrounding timber in dry weather and heavy rain.</p>
+<figure id="view"><img src="images/rain.jpg" alt="Lantern in heavy rain"><img id="dry" src="images/dry.jpg" alt="Lantern in dry weather"><i></i><b>Dry</b><b>Heavy rain</b></figure>
+<input type="range" min="0" max="100" value="50" aria-label="Dry image width in percent" oninput="document.getElementById('view').style.setProperty('--split',this.value+'%')">
+<footer><span>Two recorded frames · Static comparison</span><span>Windows x64 / C++20 / HLSL</span></footer></html>

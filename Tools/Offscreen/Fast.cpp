@@ -1,0 +1,10 @@
+// Short iteration build. The standard CMake target uses separate translation units.
+#include "../AssetImporter/Model.cpp"
+#include "../../Engine/Scene/Scene.cpp"
+#include "../../Engine/Renderer/D3D12/Device.cpp"
+#include "../../Engine/Renderer/D3D12/Draw.cpp"
+#include "../../Engine/Renderer/D3D12/Pipeline.cpp"
+#include "../../Engine/Renderer/D3D12/Upload.cpp"
+#include "../../Engine/Renderer/D3D12/Post.cpp"
+#include "../../Engine/Renderer/D3D12/Sky.cpp"
+#include "Probe.cpp"

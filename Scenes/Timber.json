@@ -1,0 +1,315 @@
+{
+  "version": 1,
+  "geometry": "../data/scene.bin",
+  "surfaces": "../data/surfaces.bin",
+  "collision": "../data/collision71.bin",
+  "layout": {
+    "size": 1024,
+    "layers": 38,
+    "mips": 5
+  },
+  "spawn": [
+    0,
+    -2.46,
+    -6
+  ],
+  "heading": 0,
+  "walk": 9,
+  "run": 17,
+  "gravity": 42,
+  "step": 1.265538,
+  "slope": 56,
+  "radius": 1.184268,
+  "height": 6.660728,
+  "camera": {
+    "zoom": 37,
+    "min": 12,
+    "max": 42,
+    "pitch": 58,
+    "lead": 4.1,
+    "fov": 0.645,
+    "focusHeight": 1.46,
+    "near": 0.2,
+    "far": 155,
+    "obstructionRadius": 0.22
+  },
+  "lighting": {
+    "ambient": [
+      0.32,
+      0.425,
+      0.65
+    ],
+    "sun": [
+      -22,
+      55,
+      26
+    ],
+    "sunColor": [
+      0.65,
+      0.665,
+      0.75
+    ],
+    "shadowCenter": [
+      -60,
+      20,
+      -13
+    ],
+    "shadowSpan": 55,
+    "exposure": 0.68,
+    "contact": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "sky": [
+      0.008,
+      0.012,
+      0.02,
+      1
+    ],
+    "lights": []
+  },
+  "clips": [
+    "READY",
+    "WALK1",
+    "WALK2",
+    "RUN1",
+    "RUN2"
+  ],
+  "states": {
+    "idle": {
+      "clips": [
+        "READY"
+      ]
+    },
+    "walk": {
+      "clips": [
+        "WALK1",
+        "WALK2"
+      ]
+    },
+    "run": {
+      "clips": [
+        "RUN1",
+        "RUN2"
+      ]
+    }
+  },
+  "instances": [
+    {
+      "name": "ROOT_PEL",
+      "first": 645384,
+      "count": 14376,
+      "material": 12,
+      "visible": true
+    },
+    {
+      "name": "L_HIP",
+      "first": 659760,
+      "count": 8424,
+      "material": 12,
+      "visible": true
+    },
+    {
+      "name": "L_KNEE",
+      "first": 668184,
+      "count": 4710,
+      "material": 12,
+      "visible": true
+    },
+    {
+      "name": "L_ANKLE",
+      "first": 672894,
+      "count": 3828,
+      "material": 12,
+      "visible": true
+    },
+    {
+      "name": "R_HIP",
+      "first": 676722,
+      "count": 8424,
+      "material": 12,
+      "visible": true
+    },
+    {
+      "name": "R_KNEE",
+      "first": 685146,
+      "count": 4710,
+      "material": 12,
+      "visible": true
+    },
+    {
+      "name": "R_ANKLE",
+      "first": 689856,
+      "count": 3828,
+      "material": 12,
+      "visible": true
+    },
+    {
+      "name": "CHEST_SE",
+      "first": 693684,
+      "count": 29952,
+      "material": 12,
+      "visible": true
+    },
+    {
+      "name": "L_SHOULD",
+      "first": 723636,
+      "count": 43356,
+      "material": 12,
+      "visible": true
+    },
+    {
+      "name": "L_ELBO",
+      "first": 766992,
+      "count": 3120,
+      "material": 12,
+      "visible": true
+    },
+    {
+      "name": "L_WRIST",
+      "first": 770112,
+      "count": 3042,
+      "material": 12,
+      "visible": true
+    },
+    {
+      "name": "R_SHOULD",
+      "first": 773154,
+      "count": 43356,
+      "material": 12,
+      "visible": true
+    },
+    {
+      "name": "R_ELBO",
+      "first": 816510,
+      "count": 3120,
+      "material": 12,
+      "visible": true
+    },
+    {
+      "name": "R_WRIST",
+      "first": 819630,
+      "count": 3042,
+      "material": 12,
+      "visible": true
+    },
+    {
+      "name": "Bow",
+      "first": 822672,
+      "count": 12,
+      "material": 14,
+      "visible": true
+    },
+    {
+      "name": "Bow",
+      "first": 822684,
+      "count": 90,
+      "material": 15,
+      "visible": true
+    },
+    {
+      "name": "Bow",
+      "first": 822774,
+      "count": 3,
+      "material": 16,
+      "visible": true
+    },
+    {
+      "name": "Bow",
+      "first": 822777,
+      "count": 39,
+      "material": 17,
+      "visible": true
+    },
+    {
+      "name": "Bow",
+      "first": 822816,
+      "count": 12,
+      "material": 18,
+      "visible": true
+    },
+    {
+      "name": "NECK",
+      "first": 822828,
+      "count": 30,
+      "material": 13,
+      "visible": true
+    },
+    {
+      "name": "HEAD",
+      "first": 822858,
+      "count": 72828,
+      "material": 12,
+      "visible": true
+    },
+    {
+      "name": "HAIR01",
+      "first": 895686,
+      "count": 6642,
+      "material": 12,
+      "visible": true
+    },
+    {
+      "name": "COAT01",
+      "first": 902328,
+      "count": 840,
+      "material": 12,
+      "visible": true
+    },
+    {
+      "name": "COAT02",
+      "first": 903168,
+      "count": 1308,
+      "material": 12,
+      "visible": true
+    }
+  ],
+  "ground": [
+    -2.51,
+    -2.425,
+    0,
+    6
+  ],
+  "graphics": {
+    "grade": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "post": [
+      1,
+      0.085,
+      1.05,
+      1
+    ],
+    "features": [
+      0.85,
+      0.7,
+      0.92,
+      1
+    ],
+    "shadows": [
+      1,
+      1,
+      0.016,
+      1
+    ]
+  },
+  "materials": "TimberMaterials.json",
+  "profile": "../data/Graphics/High.json",
+  "groupStatic": true,
+  "foliage": [
+    {
+      "slot": 8,
+      "file": "GrassWallSide.png"
+    },
+    {
+      "slot": 10,
+      "file": "GrassWallTop.png"
+    }
+  ],
+  "district": "Timber.mesh"
+}

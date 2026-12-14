@@ -1,0 +1,3004 @@
+{
+  "version": 1,
+  "geometry": "../data/scene.bin",
+  "surfaces": "../data/surfaces.bin",
+  "collision": "../data/collision71.bin",
+  "layout": {
+    "size": 1024,
+    "layers": 38,
+    "mips": 5
+  },
+  "spawn": [
+    0,
+    -2.46,
+    -6
+  ],
+  "heading": 0,
+  "walk": 9,
+  "run": 17,
+  "gravity": 42,
+  "step": 1.265538,
+  "slope": 56,
+  "radius": 1.184268,
+  "height": 6.660728,
+  "camera": {
+    "zoom": 37,
+    "min": 12,
+    "max": 42,
+    "pitch": 58,
+    "lead": 4.1,
+    "fov": 0.645,
+    "focusHeight": 1.46,
+    "near": 0.2,
+    "far": 155,
+    "obstructionRadius": 0.22
+  },
+  "lighting": {
+    "ambient": [
+      0.32,
+      0.425,
+      0.65
+    ],
+    "sun": [
+      -22,
+      55,
+      26
+    ],
+    "sunColor": [
+      0.65,
+      0.665,
+      0.75
+    ],
+    "shadowCenter": [
+      0,
+      0,
+      0
+    ],
+    "shadowSpan": 62,
+    "exposure": 0.68,
+    "contact": [
+      -9.9,
+      0,
+      -2.13,
+      0.48
+    ],
+    "sky": [
+      0.12,
+      0.15,
+      0.2,
+      1
+    ],
+    "lights": [
+      {
+        "position": [
+          15.61,
+          8.75,
+          -0.45
+        ],
+        "color": [
+          1,
+          0.476,
+          0.152
+        ],
+        "intensity": 90,
+        "range": 18.384776310850235,
+        "spot": [
+          0,
+          -1,
+          0,
+          0.32
+        ],
+        "attenuation": [
+          3,
+          1,
+          0.74,
+          0
+        ]
+      },
+      {
+        "position": [
+          -15.58,
+          8.75,
+          0.59
+        ],
+        "color": [
+          1,
+          0.476,
+          0.152
+        ],
+        "intensity": 90,
+        "range": 18.384776310850235
+      },
+      {
+        "position": [
+          15.76,
+          8.75,
+          -15.41
+        ],
+        "color": [
+          1,
+          0.476,
+          0.152
+        ],
+        "intensity": 90,
+        "range": 18.384776310850235
+      },
+      {
+        "position": [
+          -15.53,
+          8.75,
+          -15.47
+        ],
+        "color": [
+          1,
+          0.476,
+          0.152
+        ],
+        "intensity": 90,
+        "range": 18.384776310850235
+      }
+    ]
+  },
+  "clips": [
+    "READY",
+    "WALK1",
+    "WALK2",
+    "RUN1",
+    "RUN2"
+  ],
+  "states": {
+    "idle": {
+      "clips": [
+        "READY"
+      ]
+    },
+    "walk": {
+      "clips": [
+        "WALK1",
+        "WALK2"
+      ]
+    },
+    "run": {
+      "clips": [
+        "RUN1",
+        "RUN2"
+      ]
+    }
+  },
+  "instances": [
+    {
+      "name": "A1GEO6",
+      "first": 0,
+      "count": 15,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1GEO6",
+      "first": 15,
+      "count": 12,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1EXTRACTE#000",
+      "first": 27,
+      "count": 3,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#011",
+      "first": 30,
+      "count": 69,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#012",
+      "first": 99,
+      "count": 60,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#013",
+      "first": 159,
+      "count": 15,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#022",
+      "first": 174,
+      "count": 30,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#012",
+      "first": 204,
+      "count": 24,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#013",
+      "first": 228,
+      "count": 30,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#014",
+      "first": 258,
+      "count": 24,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#024",
+      "first": 282,
+      "count": 36,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1EXTRACTE#007",
+      "first": 318,
+      "count": 24,
+      "material": 7,
+      "visible": true
+    },
+    {
+      "name": "A1EXTRACTE#008",
+      "first": 342,
+      "count": 54,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1EXTRACTE#009",
+      "first": 396,
+      "count": 18,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#026",
+      "first": 414,
+      "count": 24,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#027",
+      "first": 438,
+      "count": 6,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#028",
+      "first": 444,
+      "count": 18,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#021",
+      "first": 462,
+      "count": 27,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#022",
+      "first": 489,
+      "count": 27,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#023",
+      "first": 516,
+      "count": 27,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#024",
+      "first": 543,
+      "count": 27,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#025",
+      "first": 570,
+      "count": 27,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#026",
+      "first": 597,
+      "count": 27,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#027",
+      "first": 624,
+      "count": 27,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#028",
+      "first": 651,
+      "count": 27,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#029",
+      "first": 678,
+      "count": 27,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#030",
+      "first": 705,
+      "count": 27,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#031",
+      "first": 732,
+      "count": 27,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#032",
+      "first": 759,
+      "count": 27,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1FLOOR#002",
+      "first": 786,
+      "count": 6,
+      "material": 0,
+      "visible": true
+    },
+    {
+      "name": "A1FLOOR#003",
+      "first": 792,
+      "count": 6,
+      "material": 0,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#033",
+      "first": 798,
+      "count": 6,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1FLOOR#004",
+      "first": 804,
+      "count": 6,
+      "material": 0,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#034",
+      "first": 810,
+      "count": 6,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#035",
+      "first": 816,
+      "count": 27,
+      "material": 7,
+      "visible": true
+    },
+    {
+      "name": "A1NEW_MODIFIEDW",
+      "first": 843,
+      "count": 60,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1NEW_MODIFIEDW",
+      "first": 903,
+      "count": 48,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#036",
+      "first": 951,
+      "count": 6,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1EXTRACTE#010",
+      "first": 957,
+      "count": 6,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1FLOOR#005",
+      "first": 963,
+      "count": 6,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1FLOOR#006",
+      "first": 969,
+      "count": 6,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#038",
+      "first": 975,
+      "count": 6,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#039",
+      "first": 981,
+      "count": 6,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#040",
+      "first": 987,
+      "count": 6,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#041",
+      "first": 993,
+      "count": 6,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#042",
+      "first": 999,
+      "count": 6,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#043",
+      "first": 1005,
+      "count": 6,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#044",
+      "first": 1011,
+      "count": 6,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#045",
+      "first": 1017,
+      "count": 6,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#046",
+      "first": 1023,
+      "count": 6,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#047",
+      "first": 1029,
+      "count": 6,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#048",
+      "first": 1035,
+      "count": 6,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#049",
+      "first": 1041,
+      "count": 6,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1EXTRACTE#049",
+      "first": 1047,
+      "count": 48,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1EXTRACTE#050",
+      "first": 1095,
+      "count": 18,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1EXTRACTE#051",
+      "first": 1113,
+      "count": 48,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1EXTRACTE#052",
+      "first": 1161,
+      "count": 18,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1EXTRACTE#053",
+      "first": 1179,
+      "count": 48,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1EXTRACTE#054",
+      "first": 1227,
+      "count": 18,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1EXTRACTE#055",
+      "first": 1245,
+      "count": 48,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1EXTRACTE#056",
+      "first": 1293,
+      "count": 18,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1EXTRACTE#101",
+      "first": 1311,
+      "count": 48,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1EXTRACTE#102",
+      "first": 1359,
+      "count": 18,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1EXTRACTE#103",
+      "first": 1377,
+      "count": 48,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1EXTRACTE#104",
+      "first": 1425,
+      "count": 18,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1EXTRACTE#105",
+      "first": 1443,
+      "count": 48,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1EXTRACTE#106",
+      "first": 1491,
+      "count": 18,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#064",
+      "first": 1509,
+      "count": 6,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#066",
+      "first": 1515,
+      "count": 6,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#080",
+      "first": 1521,
+      "count": 6,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1FLOOR#009",
+      "first": 1527,
+      "count": 12,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#082",
+      "first": 1539,
+      "count": 12,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1EXTRACTE#111",
+      "first": 1551,
+      "count": 24,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#092",
+      "first": 1575,
+      "count": 6,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#107",
+      "first": 1581,
+      "count": 90,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1EXTRACTE#121",
+      "first": 1671,
+      "count": 6,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#109",
+      "first": 1677,
+      "count": 6,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1FLOOR_WAL#01",
+      "first": 1683,
+      "count": 6,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1EXTRACTE#124",
+      "first": 1689,
+      "count": 6,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#118",
+      "first": 1695,
+      "count": 6,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#122",
+      "first": 1701,
+      "count": 48,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#123",
+      "first": 1749,
+      "count": 132,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#126",
+      "first": 1881,
+      "count": 54,
+      "material": 7,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#127",
+      "first": 1935,
+      "count": 18,
+      "material": 7,
+      "visible": true
+    },
+    {
+      "name": "A1FLOOR#053",
+      "first": 1953,
+      "count": 6,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#195",
+      "first": 1959,
+      "count": 3,
+      "material": 7,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#196",
+      "first": 1962,
+      "count": 3,
+      "material": 7,
+      "visible": true
+    },
+    {
+      "name": "A1EXTRACTE#125",
+      "first": 1965,
+      "count": 48,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#130",
+      "first": 2013,
+      "count": 24,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1EXTRACTE#126",
+      "first": 2037,
+      "count": 18,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1EXTRACTE#127",
+      "first": 2055,
+      "count": 48,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#133",
+      "first": 2103,
+      "count": 24,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1EXTRACTE#128",
+      "first": 2127,
+      "count": 18,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1STAIRS_NW_TOW",
+      "first": 2145,
+      "count": 120,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#134",
+      "first": 2265,
+      "count": 6,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#135",
+      "first": 2271,
+      "count": 18,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1FLOOR24#0",
+      "first": 2289,
+      "count": 6,
+      "material": 0,
+      "visible": true
+    },
+    {
+      "name": "A1FLOOR25#0",
+      "first": 2295,
+      "count": 6,
+      "material": 0,
+      "visible": true
+    },
+    {
+      "name": "A1FLOOR_LEF#06",
+      "first": 2301,
+      "count": 24,
+      "material": 0,
+      "visible": true
+    },
+    {
+      "name": "A1FLOOR_LEF#07",
+      "first": 2325,
+      "count": 24,
+      "material": 0,
+      "visible": true
+    },
+    {
+      "name": "A1FLOOR_LEF#08",
+      "first": 2349,
+      "count": 24,
+      "material": 0,
+      "visible": true
+    },
+    {
+      "name": "A1FLOOR_LEF#09",
+      "first": 2373,
+      "count": 9,
+      "material": 0,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#156",
+      "first": 2382,
+      "count": 6,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#157",
+      "first": 2388,
+      "count": 6,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#159",
+      "first": 2394,
+      "count": 6,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#165",
+      "first": 2400,
+      "count": 6,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#167",
+      "first": 2406,
+      "count": 6,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1FLOOR_LEF#17",
+      "first": 2412,
+      "count": 6,
+      "material": 0,
+      "visible": true
+    },
+    {
+      "name": "A1FLOOR_LEF#19",
+      "first": 2418,
+      "count": 6,
+      "material": 0,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#172",
+      "first": 2424,
+      "count": 21,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#173",
+      "first": 2445,
+      "count": 45,
+      "material": 7,
+      "visible": true
+    },
+    {
+      "name": "A1GEO1175",
+      "first": 2490,
+      "count": 270,
+      "material": 7,
+      "visible": true
+    },
+    {
+      "name": "A1GEO1175",
+      "first": 2760,
+      "count": 3,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#175",
+      "first": 2763,
+      "count": 24,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1FLOOR#057",
+      "first": 2787,
+      "count": 6,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1FLOOR_GATEWAY",
+      "first": 2793,
+      "count": 6,
+      "material": 0,
+      "visible": true
+    },
+    {
+      "name": "A1FLOOR_GATEBRI",
+      "first": 2799,
+      "count": 108,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1FLOOR_GATEYAR",
+      "first": 2907,
+      "count": 6,
+      "material": 0,
+      "visible": true
+    },
+    {
+      "name": "A1FLOOR_GATE_WE",
+      "first": 2913,
+      "count": 6,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1FLOOR_GATE_SE",
+      "first": 2919,
+      "count": 6,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1FLOOR_GATE#1",
+      "first": 2925,
+      "count": 6,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1FLOOR_GATE#2",
+      "first": 2931,
+      "count": 6,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#176",
+      "first": 2937,
+      "count": 6,
+      "material": 7,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#177",
+      "first": 2943,
+      "count": 150,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1STAIRS_NW01",
+      "first": 3093,
+      "count": 120,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#184",
+      "first": 3213,
+      "count": 96,
+      "material": 7,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#185",
+      "first": 3309,
+      "count": 12,
+      "material": 7,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#186",
+      "first": 3321,
+      "count": 36,
+      "material": 7,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#187",
+      "first": 3357,
+      "count": 6,
+      "material": 7,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#188",
+      "first": 3363,
+      "count": 6,
+      "material": 7,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#189",
+      "first": 3369,
+      "count": 6,
+      "material": 7,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#190",
+      "first": 3375,
+      "count": 6,
+      "material": 7,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#191",
+      "first": 3381,
+      "count": 18,
+      "material": 7,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#192",
+      "first": 3399,
+      "count": 18,
+      "material": 7,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#197",
+      "first": 3417,
+      "count": 48,
+      "material": 7,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#198",
+      "first": 3465,
+      "count": 240,
+      "material": 7,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#209",
+      "first": 3705,
+      "count": 6,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#210",
+      "first": 3711,
+      "count": 9,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#213",
+      "first": 3720,
+      "count": 6,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#214",
+      "first": 3726,
+      "count": 12,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1GEO1291",
+      "first": 3738,
+      "count": 6,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1GEO1291",
+      "first": 3744,
+      "count": 6,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1NC_PLANT#1",
+      "first": 3750,
+      "count": 12,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#216",
+      "first": 3762,
+      "count": 6,
+      "material": 7,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#219",
+      "first": 3768,
+      "count": 6,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#220",
+      "first": 3774,
+      "count": 6,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#222",
+      "first": 3780,
+      "count": 6,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#223",
+      "first": 3786,
+      "count": 6,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#253",
+      "first": 3792,
+      "count": 24,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#254",
+      "first": 3816,
+      "count": 30,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#255",
+      "first": 3846,
+      "count": 24,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#249",
+      "first": 3870,
+      "count": 39,
+      "material": 4,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#263",
+      "first": 3909,
+      "count": 36,
+      "material": 7,
+      "visible": true
+    },
+    {
+      "name": "A1GEO1443",
+      "first": 3945,
+      "count": 24,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1GEO1443",
+      "first": 3969,
+      "count": 9,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1GEO1445",
+      "first": 3978,
+      "count": 24,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1GEO1445",
+      "first": 4002,
+      "count": 3,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#261",
+      "first": 4005,
+      "count": 6,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#262",
+      "first": 4011,
+      "count": 6,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#265",
+      "first": 4017,
+      "count": 6,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#267",
+      "first": 4023,
+      "count": 6,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#268",
+      "first": 4029,
+      "count": 6,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#269",
+      "first": 4035,
+      "count": 18,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#270",
+      "first": 4053,
+      "count": 12,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#272",
+      "first": 4065,
+      "count": 6,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#276",
+      "first": 4071,
+      "count": 6,
+      "material": 7,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#213",
+      "first": 4077,
+      "count": 3,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#214",
+      "first": 4080,
+      "count": 3,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#215",
+      "first": 4083,
+      "count": 3,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#216",
+      "first": 4086,
+      "count": 3,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#217",
+      "first": 4089,
+      "count": 3,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#218",
+      "first": 4092,
+      "count": 3,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#219",
+      "first": 4095,
+      "count": 3,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#220",
+      "first": 4098,
+      "count": 3,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1NCNSNODE#0",
+      "first": 4101,
+      "count": 24,
+      "material": 11,
+      "visible": true
+    },
+    {
+      "name": "A1EXTRACTE#129",
+      "first": 4125,
+      "count": 48,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#280",
+      "first": 4173,
+      "count": 24,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1EXTRACTE#130",
+      "first": 4197,
+      "count": 18,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#221",
+      "first": 4215,
+      "count": 3,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#222",
+      "first": 4218,
+      "count": 3,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#223",
+      "first": 4221,
+      "count": 3,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#224",
+      "first": 4224,
+      "count": 3,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#225",
+      "first": 4227,
+      "count": 3,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#226",
+      "first": 4230,
+      "count": 3,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#227",
+      "first": 4233,
+      "count": 3,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#228",
+      "first": 4236,
+      "count": 3,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1NCNSNODE#1",
+      "first": 4239,
+      "count": 24,
+      "material": 11,
+      "visible": true
+    },
+    {
+      "name": "A1EXTRACTE#131",
+      "first": 4263,
+      "count": 48,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#284",
+      "first": 4311,
+      "count": 24,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1EXTRACTE#132",
+      "first": 4335,
+      "count": 18,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#229",
+      "first": 4353,
+      "count": 3,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#230",
+      "first": 4356,
+      "count": 3,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#231",
+      "first": 4359,
+      "count": 3,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#232",
+      "first": 4362,
+      "count": 3,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#233",
+      "first": 4365,
+      "count": 3,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#234",
+      "first": 4368,
+      "count": 3,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#235",
+      "first": 4371,
+      "count": 3,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#236",
+      "first": 4374,
+      "count": 3,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1NCNSNODE#2",
+      "first": 4377,
+      "count": 24,
+      "material": 11,
+      "visible": true
+    },
+    {
+      "name": "A1EXTRACTE#133",
+      "first": 4401,
+      "count": 48,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#288",
+      "first": 4449,
+      "count": 24,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1EXTRACTE#134",
+      "first": 4473,
+      "count": 18,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1EXTRACTE#135",
+      "first": 4491,
+      "count": 48,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#237",
+      "first": 4539,
+      "count": 3,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#238",
+      "first": 4542,
+      "count": 3,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#239",
+      "first": 4545,
+      "count": 3,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#240",
+      "first": 4548,
+      "count": 3,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#241",
+      "first": 4551,
+      "count": 3,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#242",
+      "first": 4554,
+      "count": 3,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#243",
+      "first": 4557,
+      "count": 3,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#244",
+      "first": 4560,
+      "count": 3,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1NCNSNODE#3",
+      "first": 4563,
+      "count": 24,
+      "material": 11,
+      "visible": true
+    },
+    {
+      "name": "A1EXTRACTE#136",
+      "first": 4587,
+      "count": 48,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#292",
+      "first": 4635,
+      "count": 24,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1EXTRACTE#137",
+      "first": 4659,
+      "count": 18,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#245",
+      "first": 4677,
+      "count": 3,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#246",
+      "first": 4680,
+      "count": 3,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#247",
+      "first": 4683,
+      "count": 3,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#248",
+      "first": 4686,
+      "count": 3,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#249",
+      "first": 4689,
+      "count": 3,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#250",
+      "first": 4692,
+      "count": 3,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#251",
+      "first": 4695,
+      "count": 3,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#252",
+      "first": 4698,
+      "count": 3,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1NCNSNODE#4",
+      "first": 4701,
+      "count": 24,
+      "material": 11,
+      "visible": true
+    },
+    {
+      "name": "A1EXTRACTE#138",
+      "first": 4725,
+      "count": 48,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#296",
+      "first": 4773,
+      "count": 24,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1EXTRACTE#139",
+      "first": 4797,
+      "count": 18,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#299",
+      "first": 4815,
+      "count": 6,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#300",
+      "first": 4821,
+      "count": 6,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#317",
+      "first": 4827,
+      "count": 12,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#318",
+      "first": 4839,
+      "count": 12,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#320",
+      "first": 4851,
+      "count": 12,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#321",
+      "first": 4863,
+      "count": 12,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#344",
+      "first": 4875,
+      "count": 12,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#345",
+      "first": 4887,
+      "count": 12,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#354",
+      "first": 4899,
+      "count": 6,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#355",
+      "first": 4905,
+      "count": 6,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#356",
+      "first": 4911,
+      "count": 33,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#357",
+      "first": 4944,
+      "count": 33,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#358",
+      "first": 4977,
+      "count": 27,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#359",
+      "first": 5004,
+      "count": 6,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#360",
+      "first": 5010,
+      "count": 33,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#361",
+      "first": 5043,
+      "count": 33,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#362",
+      "first": 5076,
+      "count": 6,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#364",
+      "first": 5082,
+      "count": 6,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#365",
+      "first": 5088,
+      "count": 6,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#366",
+      "first": 5094,
+      "count": 33,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#367",
+      "first": 5127,
+      "count": 33,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#368",
+      "first": 5160,
+      "count": 27,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#369",
+      "first": 5187,
+      "count": 6,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#370",
+      "first": 5193,
+      "count": 33,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#371",
+      "first": 5226,
+      "count": 33,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#372",
+      "first": 5259,
+      "count": 6,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#373",
+      "first": 5265,
+      "count": 6,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#374",
+      "first": 5271,
+      "count": 6,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1NSNCRECTANGLE",
+      "first": 5277,
+      "count": 6,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#253",
+      "first": 5283,
+      "count": 27,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#254",
+      "first": 5310,
+      "count": 27,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#255",
+      "first": 5337,
+      "count": 27,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#256",
+      "first": 5364,
+      "count": 27,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#257",
+      "first": 5391,
+      "count": 27,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1FLOOR_NEW5#0",
+      "first": 5418,
+      "count": 6,
+      "material": 0,
+      "visible": true
+    },
+    {
+      "name": "A1LINE04#0",
+      "first": 5424,
+      "count": 6,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1EXTRACTE#140",
+      "first": 5430,
+      "count": 6,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1EXTRACTE#141",
+      "first": 5436,
+      "count": 6,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1EXTRACTE#142",
+      "first": 5442,
+      "count": 6,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1EXTRACTE#143",
+      "first": 5448,
+      "count": 6,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1EXTRACTE#144",
+      "first": 5454,
+      "count": 9,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1EXTRACTE#145",
+      "first": 5463,
+      "count": 6,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1EXTRACTE#146",
+      "first": 5469,
+      "count": 6,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1EXTRACTE#147",
+      "first": 5475,
+      "count": 6,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1EXTRACTE#148",
+      "first": 5481,
+      "count": 6,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1LINE05#0",
+      "first": 5487,
+      "count": 3,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1LINE06#0",
+      "first": 5490,
+      "count": 6,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1LINE07",
+      "first": 5496,
+      "count": 9,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1EXTRACTE#149",
+      "first": 5505,
+      "count": 48,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1EXTRACTE#150",
+      "first": 5553,
+      "count": 18,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#258",
+      "first": 5571,
+      "count": 27,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1RECTANGLE15",
+      "first": 5598,
+      "count": 6,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1LINE11",
+      "first": 5604,
+      "count": 6,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1LINE15",
+      "first": 5610,
+      "count": 6,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1LINE16",
+      "first": 5616,
+      "count": 6,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1LINE19",
+      "first": 5622,
+      "count": 6,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1RECTANGLE16",
+      "first": 5628,
+      "count": 6,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1NEWFACE01",
+      "first": 5634,
+      "count": 3,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1NEWFACE02",
+      "first": 5637,
+      "count": 3,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1NEWFACE03",
+      "first": 5640,
+      "count": 3,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1NEWFACE04",
+      "first": 5643,
+      "count": 3,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1NEWFACE05",
+      "first": 5646,
+      "count": 3,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1NEWFACE06",
+      "first": 5649,
+      "count": 3,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1NEWFACE07",
+      "first": 5652,
+      "count": 3,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1NEWFACE08",
+      "first": 5655,
+      "count": 3,
+      "material": 7,
+      "visible": true
+    },
+    {
+      "name": "A1NEWFACE09",
+      "first": 5658,
+      "count": 3,
+      "material": 7,
+      "visible": true
+    },
+    {
+      "name": "A1RECTANGLE08",
+      "first": 5661,
+      "count": 6,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#275",
+      "first": 5667,
+      "count": 27,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1POLYSET#276",
+      "first": 5694,
+      "count": 27,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1EXTRACTE#161",
+      "first": 5721,
+      "count": 48,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#597",
+      "first": 5769,
+      "count": 24,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1EXTRACTE#162",
+      "first": 5793,
+      "count": 18,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1EXTRACTE#163",
+      "first": 5811,
+      "count": 24,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1EXTRACTE#164",
+      "first": 5835,
+      "count": 6,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1EXTRACTE#165",
+      "first": 5841,
+      "count": 6,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1EXTRACTE#167",
+      "first": 5847,
+      "count": 6,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1EXTRACTE#168",
+      "first": 5853,
+      "count": 18,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#598",
+      "first": 5871,
+      "count": 24,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1EXTRACTE#169",
+      "first": 5895,
+      "count": 6,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#599",
+      "first": 5901,
+      "count": 24,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1EXTRACTE#170",
+      "first": 5925,
+      "count": 6,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#610",
+      "first": 5931,
+      "count": 12,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#611",
+      "first": 5943,
+      "count": 12,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "A1NODE#620",
+      "first": 5955,
+      "count": 24,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1EXTRACTE#172",
+      "first": 5979,
+      "count": 48,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1EXTRACTE#173",
+      "first": 6027,
+      "count": 18,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "A1XP_MISTR",
+      "first": 6045,
+      "count": 84,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "Stair pins",
+      "first": 6129,
+      "count": 3456,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "Oak wheel -1",
+      "first": 9585,
+      "count": 5184,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "Tyre and axle -1",
+      "first": 14769,
+      "count": 3600,
+      "material": 5,
+      "visible": true
+    },
+    {
+      "name": "Curb -1",
+      "first": 18369,
+      "count": 2304,
+      "material": 7,
+      "visible": true
+    },
+    {
+      "name": "Oak wheel 1",
+      "first": 20673,
+      "count": 5184,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "Tyre and axle 1",
+      "first": 25857,
+      "count": 3600,
+      "material": 5,
+      "visible": true
+    },
+    {
+      "name": "Curb 1",
+      "first": 29457,
+      "count": 2304,
+      "material": 7,
+      "visible": true
+    },
+    {
+      "name": "Post bands A1EXTRACTE#126",
+      "first": 31761,
+      "count": 576,
+      "material": 5,
+      "visible": true
+    },
+    {
+      "name": "Post bands A1EXTRACTE#128",
+      "first": 32337,
+      "count": 576,
+      "material": 5,
+      "visible": true
+    },
+    {
+      "name": "Post bands A1EXTRACTE#130",
+      "first": 32913,
+      "count": 576,
+      "material": 5,
+      "visible": true
+    },
+    {
+      "name": "Post bands A1EXTRACTE#132",
+      "first": 33489,
+      "count": 576,
+      "material": 5,
+      "visible": true
+    },
+    {
+      "name": "Post bands A1EXTRACTE#137",
+      "first": 34065,
+      "count": 576,
+      "material": 5,
+      "visible": true
+    },
+    {
+      "name": "Post bands A1EXTRACTE#139",
+      "first": 34641,
+      "count": 576,
+      "material": 5,
+      "visible": true
+    },
+    {
+      "name": "Post bands A1EXTRACTE#162",
+      "first": 35217,
+      "count": 576,
+      "material": 5,
+      "visible": true
+    },
+    {
+      "name": "Post bands A1EXTRACTE#173",
+      "first": 35793,
+      "count": 576,
+      "material": 5,
+      "visible": true
+    },
+    {
+      "name": "Bridge rivets",
+      "first": 36369,
+      "count": 7776,
+      "material": 5,
+      "visible": true
+    },
+    {
+      "name": "Gate reveals -1",
+      "first": 44145,
+      "count": 4368,
+      "material": 7,
+      "visible": true
+    },
+    {
+      "name": "Gate reveals 1",
+      "first": 48513,
+      "count": 4368,
+      "material": 7,
+      "visible": true
+    },
+    {
+      "name": "Post pegs 0",
+      "first": 52881,
+      "count": 576,
+      "material": 4,
+      "visible": true
+    },
+    {
+      "name": "Post pegs 1",
+      "first": 53457,
+      "count": 576,
+      "material": 4,
+      "visible": true
+    },
+    {
+      "name": "Post pegs 2",
+      "first": 54033,
+      "count": 576,
+      "material": 4,
+      "visible": true
+    },
+    {
+      "name": "Post pegs 3",
+      "first": 54609,
+      "count": 576,
+      "material": 4,
+      "visible": true
+    },
+    {
+      "name": "Post pegs 4",
+      "first": 55185,
+      "count": 576,
+      "material": 4,
+      "visible": true
+    },
+    {
+      "name": "Post pegs 5",
+      "first": 55761,
+      "count": 576,
+      "material": 4,
+      "visible": true
+    },
+    {
+      "name": "Post pegs 6",
+      "first": 56337,
+      "count": 576,
+      "material": 4,
+      "visible": true
+    },
+    {
+      "name": "Post pegs 7",
+      "first": 56913,
+      "count": 576,
+      "material": 4,
+      "visible": true
+    },
+    {
+      "name": "Coach bolts",
+      "first": 57489,
+      "count": 3168,
+      "material": 5,
+      "visible": true
+    },
+    {
+      "name": "Oat straw",
+      "first": 60657,
+      "count": 23400,
+      "material": 4,
+      "visible": true
+    },
+    {
+      "name": "earth_Yard",
+      "first": 84057,
+      "count": 69888,
+      "material": 0,
+      "visible": true
+    },
+    {
+      "name": "grit_Spill0",
+      "first": 153945,
+      "count": 19404,
+      "material": 6,
+      "visible": true
+    },
+    {
+      "name": "grit_Spill1",
+      "first": 173349,
+      "count": 19404,
+      "material": 6,
+      "visible": true
+    },
+    {
+      "name": "grit_Spill2",
+      "first": 192753,
+      "count": 19404,
+      "material": 6,
+      "visible": true
+    },
+    {
+      "name": "grit_Spill3",
+      "first": 212157,
+      "count": 19404,
+      "material": 6,
+      "visible": true
+    },
+    {
+      "name": "hardware_Lantern0",
+      "first": 231561,
+      "count": 3240,
+      "material": 5,
+      "visible": true
+    },
+    {
+      "name": "hardware_Lantern1",
+      "first": 234801,
+      "count": 3240,
+      "material": 5,
+      "visible": true
+    },
+    {
+      "name": "hardware_Lantern2",
+      "first": 238041,
+      "count": 3240,
+      "material": 5,
+      "visible": true
+    },
+    {
+      "name": "hardware_Lantern3",
+      "first": 241281,
+      "count": 3240,
+      "material": 5,
+      "visible": true
+    },
+    {
+      "name": "hardware_Lantern4",
+      "first": 244521,
+      "count": 3240,
+      "material": 5,
+      "visible": true
+    },
+    {
+      "name": "plank_Bridge0",
+      "first": 247761,
+      "count": 2916,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "plank_Cart",
+      "first": 250677,
+      "count": 3240,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "plank_Post0",
+      "first": 253917,
+      "count": 648,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "plank_Post1",
+      "first": 254565,
+      "count": 648,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "plank_Post2",
+      "first": 255213,
+      "count": 648,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "plank_Post3",
+      "first": 255861,
+      "count": 648,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "plank_Post4",
+      "first": 256509,
+      "count": 648,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "plank_Post5",
+      "first": 257157,
+      "count": 648,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "plank_Post6",
+      "first": 257805,
+      "count": 648,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "plank_Post7",
+      "first": 258453,
+      "count": 648,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "plank_Treads",
+      "first": 259101,
+      "count": 3888,
+      "material": 2,
+      "visible": true
+    },
+    {
+      "name": "side_Brick-1",
+      "first": 262989,
+      "count": 21060,
+      "material": 3,
+      "visible": true
+    },
+    {
+      "name": "side_Brick1",
+      "first": 284049,
+      "count": 21384,
+      "material": 3,
+      "visible": true
+    },
+    {
+      "name": "paver_Mosaic0",
+      "first": 305433,
+      "count": 23988,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "paver_Mosaic1",
+      "first": 329421,
+      "count": 19464,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "paver_Mosaic2",
+      "first": 348885,
+      "count": 18006,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "paver_Mosaic3",
+      "first": 366891,
+      "count": 15516,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "grit_Collars",
+      "first": 382407,
+      "count": 191748,
+      "material": 6,
+      "visible": true
+    },
+    {
+      "name": "fallen_Collapse",
+      "first": 574155,
+      "count": 25512,
+      "material": 1,
+      "visible": true
+    },
+    {
+      "name": "hardware_Rim",
+      "first": 599667,
+      "count": 8160,
+      "material": 5,
+      "visible": true
+    },
+    {
+      "name": "reed_Wisps",
+      "first": 607827,
+      "count": 18000,
+      "material": 4,
+      "visible": true
+    },
+    {
+      "name": "Cart straw detail",
+      "first": 625827,
+      "count": 6705,
+      "material": 4,
+      "visible": true
+    },
+    {
+      "name": "Cart straw detail",
+      "first": 632532,
+      "count": 6480,
+      "material": 4,
+      "visible": true
+    },
+    {
+      "name": "Cart straw detail",
+      "first": 639012,
+      "count": 6372,
+      "material": 4,
+      "visible": true
+    },
+    {
+      "name": "ROOT_PEL",
+      "first": 645384,
+      "count": 14376,
+      "material": 12,
+      "visible": true
+    },
+    {
+      "name": "L_HIP",
+      "first": 659760,
+      "count": 8424,
+      "material": 12,
+      "visible": true
+    },
+    {
+      "name": "L_KNEE",
+      "first": 668184,
+      "count": 4710,
+      "material": 12,
+      "visible": true
+    },
+    {
+      "name": "L_ANKLE",
+      "first": 672894,
+      "count": 3828,
+      "material": 12,
+      "visible": true
+    },
+    {
+      "name": "R_HIP",
+      "first": 676722,
+      "count": 8424,
+      "material": 12,
+      "visible": true
+    },
+    {
+      "name": "R_KNEE",
+      "first": 685146,
+      "count": 4710,
+      "material": 12,
+      "visible": true
+    },
+    {
+      "name": "R_ANKLE",
+      "first": 689856,
+      "count": 3828,
+      "material": 12,
+      "visible": true
+    },
+    {
+      "name": "CHEST_SE",
+      "first": 693684,
+      "count": 29952,
+      "material": 12,
+      "visible": true
+    },
+    {
+      "name": "L_SHOULD",
+      "first": 723636,
+      "count": 43356,
+      "material": 12,
+      "visible": true
+    },
+    {
+      "name": "L_ELBO",
+      "first": 766992,
+      "count": 3120,
+      "material": 12,
+      "visible": true
+    },
+    {
+      "name": "L_WRIST",
+      "first": 770112,
+      "count": 3042,
+      "material": 12,
+      "visible": true
+    },
+    {
+      "name": "R_SHOULD",
+      "first": 773154,
+      "count": 43356,
+      "material": 12,
+      "visible": true
+    },
+    {
+      "name": "R_ELBO",
+      "first": 816510,
+      "count": 3120,
+      "material": 12,
+      "visible": true
+    },
+    {
+      "name": "R_WRIST",
+      "first": 819630,
+      "count": 3042,
+      "material": 12,
+      "visible": true
+    },
+    {
+      "name": "Bow",
+      "first": 822672,
+      "count": 12,
+      "material": 14,
+      "visible": true
+    },
+    {
+      "name": "Bow",
+      "first": 822684,
+      "count": 90,
+      "material": 15,
+      "visible": true
+    },
+    {
+      "name": "Bow",
+      "first": 822774,
+      "count": 3,
+      "material": 16,
+      "visible": true
+    },
+    {
+      "name": "Bow",
+      "first": 822777,
+      "count": 39,
+      "material": 17,
+      "visible": true
+    },
+    {
+      "name": "Bow",
+      "first": 822816,
+      "count": 12,
+      "material": 18,
+      "visible": true
+    },
+    {
+      "name": "NECK",
+      "first": 822828,
+      "count": 30,
+      "material": 13,
+      "visible": true
+    },
+    {
+      "name": "HEAD",
+      "first": 822858,
+      "count": 72828,
+      "material": 12,
+      "visible": true
+    },
+    {
+      "name": "HAIR01",
+      "first": 895686,
+      "count": 6642,
+      "material": 12,
+      "visible": true
+    },
+    {
+      "name": "COAT01",
+      "first": 902328,
+      "count": 840,
+      "material": 12,
+      "visible": true
+    },
+    {
+      "name": "COAT02",
+      "first": 903168,
+      "count": 1308,
+      "material": 12,
+      "visible": true
+    }
+  ],
+  "ground": [
+    -2.51,
+    -2.425,
+    0,
+    6
+  ],
+  "graphics": {
+    "grade": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "post": [
+      1,
+      0.085,
+      1.05,
+      1
+    ],
+    "features": [
+      0.85,
+      0.7,
+      0.92,
+      1
+    ],
+    "shadows": [
+      1,
+      1,
+      0.016,
+      1
+    ]
+  },
+  "materials": "Enhanced.json",
+  "weather": "../data/EnvironmentProfiles/Outdoor.json"
+}

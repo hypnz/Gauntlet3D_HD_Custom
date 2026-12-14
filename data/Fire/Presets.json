@@ -1,0 +1,332 @@
+{
+  "Candle": {
+    "height": 0.29,
+    "width": 0.09,
+    "temperature": 1700,
+    "turbulence": 0.48,
+    "brightness": 5,
+    "windSensitivity": 0.25,
+    "smoke": 0.04,
+    "embers": 0,
+    "light": 18,
+    "radius": 8,
+    "speed": 0.75,
+    "edge": [
+      1,
+      0.076,
+      0.004
+    ],
+    "middle": [
+      1,
+      0.45,
+      0.033
+    ],
+    "core": [
+      1,
+      0.89,
+      0.54
+    ],
+    "rainSensitivity": 0.56,
+    "quality": 3
+  },
+  "OilLantern": {
+    "height": 0.49,
+    "width": 0.17,
+    "temperature": 1960,
+    "turbulence": 0.69,
+    "brightness": 6,
+    "windSensitivity": 0.016,
+    "smoke": 0.06,
+    "embers": 0.02,
+    "light": 69,
+    "radius": 18,
+    "speed": 1,
+    "edge": [
+      1,
+      0.076,
+      0.004
+    ],
+    "middle": [
+      1,
+      0.45,
+      0.033
+    ],
+    "core": [
+      1,
+      0.89,
+      0.54
+    ],
+    "rainSensitivity": 0.56,
+    "quality": 3
+  },
+  "WallTorch": {
+    "height": 1.2,
+    "width": 0.41,
+    "temperature": 1800,
+    "turbulence": 1.1,
+    "brightness": 7,
+    "windSensitivity": 0.6,
+    "smoke": 0.35,
+    "embers": 0.42,
+    "light": 108,
+    "radius": 22,
+    "speed": 1.3,
+    "edge": [
+      1,
+      0.076,
+      0.004
+    ],
+    "middle": [
+      1,
+      0.45,
+      0.033
+    ],
+    "core": [
+      1,
+      0.89,
+      0.54
+    ],
+    "rainSensitivity": 0.56,
+    "quality": 3
+  },
+  "StandingTorch": {
+    "height": 1.6,
+    "width": 0.6,
+    "temperature": 2100,
+    "turbulence": 1.1,
+    "brightness": 8,
+    "windSensitivity": 0.65,
+    "smoke": 0.3,
+    "embers": 0.45,
+    "light": 136,
+    "radius": 25,
+    "speed": 1.2,
+    "edge": [
+      1,
+      0.076,
+      0.004
+    ],
+    "middle": [
+      1,
+      0.45,
+      0.033
+    ],
+    "core": [
+      1,
+      0.89,
+      0.54
+    ],
+    "rainSensitivity": 0.56,
+    "quality": 3
+  },
+  "Campfire": {
+    "height": 1.7,
+    "width": 1.32,
+    "temperature": 1600,
+    "turbulence": 1.4,
+    "brightness": 6,
+    "windSensitivity": 0.85,
+    "smoke": 0.66,
+    "embers": 0.82,
+    "light": 140,
+    "radius": 24,
+    "speed": 0.82,
+    "edge": [
+      1,
+      0.076,
+      0.004
+    ],
+    "middle": [
+      1,
+      0.45,
+      0.033
+    ],
+    "core": [
+      1,
+      0.89,
+      0.54
+    ],
+    "rainSensitivity": 0.56,
+    "quality": 3
+  },
+  "Fireplace": {
+    "height": 1.1,
+    "width": 1.5,
+    "temperature": 1600,
+    "turbulence": 1,
+    "brightness": 7,
+    "windSensitivity": 0.2,
+    "smoke": 0.39,
+    "embers": 0.61,
+    "light": 104,
+    "radius": 19,
+    "speed": 0.9,
+    "edge": [
+      1,
+      0.076,
+      0.004
+    ],
+    "middle": [
+      1,
+      0.45,
+      0.033
+    ],
+    "core": [
+      1,
+      0.89,
+      0.54
+    ],
+    "rainSensitivity": 0.56,
+    "quality": 3
+  },
+  "Brazier": {
+    "height": 1.39,
+    "width": 1.04,
+    "temperature": 2050,
+    "turbulence": 1.2,
+    "brightness": 8,
+    "windSensitivity": 0.8,
+    "smoke": 0.42,
+    "embers": 0.56,
+    "light": 118,
+    "radius": 20,
+    "speed": 1.2,
+    "edge": [
+      1,
+      0.076,
+      0.004
+    ],
+    "middle": [
+      1,
+      0.45,
+      0.033
+    ],
+    "core": [
+      1,
+      0.89,
+      0.54
+    ],
+    "rainSensitivity": 0.56,
+    "quality": 3
+  },
+  "BurningDebris": {
+    "height": 0.84,
+    "width": 0.9,
+    "temperature": 1700,
+    "turbulence": 1.3,
+    "brightness": 5,
+    "windSensitivity": 1,
+    "smoke": 0.95,
+    "embers": 0.79,
+    "light": 72,
+    "radius": 17,
+    "speed": 1.4,
+    "edge": [
+      1,
+      0.076,
+      0.004
+    ],
+    "middle": [
+      1,
+      0.45,
+      0.033
+    ],
+    "core": [
+      1,
+      0.89,
+      0.54
+    ],
+    "rainSensitivity": 0.56,
+    "quality": 3
+  },
+  "MagicalFire": {
+    "height": 0.84,
+    "width": 0.32,
+    "temperature": 3300,
+    "turbulence": 1,
+    "brightness": 7,
+    "windSensitivity": 0.4,
+    "smoke": 0.21,
+    "embers": 0.65,
+    "light": 95,
+    "radius": 20,
+    "speed": 0.75,
+    "edge": [
+      0.24,
+      0.004,
+      0.74
+    ],
+    "middle": [
+      0.65,
+      0.18,
+      1
+    ],
+    "core": [
+      1,
+      0.72,
+      1
+    ],
+    "rainSensitivity": 0.56,
+    "quality": 3
+  },
+  "BlueFlame": {
+    "height": 0.8,
+    "width": 0.33,
+    "temperature": 5000,
+    "turbulence": 0.8,
+    "brightness": 6,
+    "windSensitivity": 0.45,
+    "smoke": 0.1,
+    "embers": 0.18,
+    "light": 83,
+    "radius": 18,
+    "speed": 0.9,
+    "edge": [
+      0.002,
+      0.08,
+      1
+    ],
+    "middle": [
+      0.05,
+      0.6,
+      1
+    ],
+    "core": [
+      0.71,
+      0.96,
+      1
+    ],
+    "rainSensitivity": 0.56,
+    "quality": 3
+  },
+  "GreenFlame": {
+    "height": 0.9,
+    "width": 0.38,
+    "temperature": 3400,
+    "turbulence": 1,
+    "brightness": 7,
+    "windSensitivity": 0.44,
+    "smoke": 0.17,
+    "embers": 0.46,
+    "light": 84,
+    "radius": 17,
+    "speed": 0.88,
+    "edge": [
+      0.01,
+      0.38,
+      0.085
+    ],
+    "middle": [
+      0.06,
+      1,
+      0.19
+    ],
+    "core": [
+      0.77,
+      1,
+      0.63
+    ],
+    "rainSensitivity": 0.56,
+    "quality": 3
+  }
+}
